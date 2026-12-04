@@ -1,13 +1,19 @@
 ---
 name: defuddle
-description: Extract clean Markdown from HTML pages with Defuddle CLI.
+description: Use an installed Defuddle CLI to extract the main content of public HTML pages as clean Markdown.
 ---
 
 # Defuddle
 
-Use Defuddle CLI when the user wants clean Markdown extracted from a web page. It removes navigation, ads, and other page clutter.
+Use Defuddle CLI when it is already installed and a public HTML page needs
+clutter-free main-content extraction. Check availability with
+`command -v defuddle` before invoking it.
 
-Check availability with `defuddle --help`. If it is missing, explain the dependency and offer installation with `npm install -g defuddle`. Do not claim extraction succeeded if the tool is unavailable or returns an error.
+If Defuddle is unavailable or cannot access or extract the page, continue with
+an already available, permitted read-only browser, HTTP, or search tool when
+that is sufficient. Otherwise report the access or extraction limitation. Do
+not install Defuddle, authenticate to a service, or use a paid service unless
+the user separately requests and authorizes that action.
 
 ## Usage
 
