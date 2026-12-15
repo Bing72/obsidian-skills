@@ -19,10 +19,11 @@ Use valid Obsidian-specific Markdown for the requested note. Ordinary Markdown d
 ## Required invariants
 
 - Preserve unrelated content and existing link targets.
-- Use `[[wikilinks]]` for vault-internal notes and normal Markdown links for external URLs.
+- Use `[[wikilinks]]` for vault-internal notes, or Markdown links if the vault is set to use them (see [VAULT_SETTINGS.md](references/VAULT_SETTINGS.md)), and normal Markdown links for external URLs.
 - Keep YAML frontmatter valid and verify edited links, embeds, callouts, and block references. Claim reading-view rendering only when it was actually checked in Obsidian.
 
 ## Read when needed
 
 - For wikilinks, tags, comments, highlighting, math, Mermaid, footnotes, and a complete example, read [SYNTAX_REFERENCE.md](references/SYNTAX_REFERENCE.md).
+- When writing files directly, read [VAULT_SETTINGS.md](references/VAULT_SETTINGS.md) for the vault's link format, attachment folder, new-note location, templates and daily-notes settings.
 - For detailed syntax, read only the relevant reference: [PROPERTIES.md](references/PROPERTIES.md), [EMBEDS.md](references/EMBEDS.md), or [CALLOUTS.md](references/CALLOUTS.md).
